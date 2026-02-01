@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diario El Universo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="newspaper-container">
+      <header class="fade-in">
+        <h1 class="newspaper-name">El Universo</h1>
+        <div class="meta-info">
+          <span class="location">Guayaquil, Ecuador</span>
+          <span class="date">Febrero 14, 2026</span>
+        </div>
+        <hr class="divider-double" />
+      </header>
+
+      <section class="headline-section fade-in">
+        <h2 class="main-headline">WILL YOU BE MY VALENTINE?</h2>
+      </section>
+
+      <section class="image-section fade-in">
+        <div class="photo-frame">
+          <img src="amor.jpeg" alt="Nicole y Yo" class="main-photo" />
+        </div>
+      </section>
+
+      <section class="interaction-section fade-in">
+        <div class="button-group">
+          <button id="yesBtn" class="newspaper-btn yes-btn">SI</button>
+          <button id="noBtn" class="newspaper-btn no-btn">NO</button>
+        </div>
+      </section>
+
+      <footer id="finalMessage" class="footer-caption hidden-message">
+        <hr class="divider-thin" />
+        <p class="caption-text">
+          Te amo mi amor, es un placer </br>poder compartir esta San Valentin contigo  <3
+        </p>
+        <hr class="divider-thin" />
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
